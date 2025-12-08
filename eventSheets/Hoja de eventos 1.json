@@ -1,0 +1,12 @@
+{
+	"name": "Hoja de eventos 1",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [],
+			"actions": [],
+			"sid": 841173393646264
+		}
+	],
+	"sid": 929306679765430
+}

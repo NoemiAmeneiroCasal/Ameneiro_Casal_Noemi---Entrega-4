@@ -1,0 +1,27 @@
+{
+	"name": "Hoja de eventos 2",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-clicked",
+					"objectClass": "Empezar",
+					"sid": 406608645438934
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 243949593694357,
+					"parameters": {
+						"layout": "Escena 1"
+					}
+				}
+			],
+			"sid": 213748535753711
+		}
+	],
+	"sid": 579078878999654
+}
