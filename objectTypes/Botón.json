@@ -1,0 +1,9 @@
+{
+	"name": "Botón",
+	"plugin-id": "Button",
+	"sid": 102048464366818,
+	"isGlobal": false,
+	"editorNewInstanceIsReplica": true,
+	"instanceVariables": [],
+	"behaviorTypes": []
+}
