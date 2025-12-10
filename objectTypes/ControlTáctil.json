@@ -1,0 +1,14 @@
+{
+	"name": "ControlTáctil",
+	"plugin-id": "Touch",
+	"sid": 266958348954537,
+	"singleglobal-inst": {
+		"type": "ControlTáctil",
+		"properties": {
+			"use-mouse-input": true
+		},
+		"uid": 16,
+		"sid": 412695446955769,
+		"tags": ""
+	}
+}

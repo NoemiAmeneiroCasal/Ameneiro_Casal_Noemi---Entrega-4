@@ -26,6 +26,20 @@
 			"name": "Sprite",
 			"author": "Scirra",
 			"bundled": false
+		},
+		{
+			"type": "plugin",
+			"id": "Touch",
+			"name": "Control táctil",
+			"author": "Scirra",
+			"bundled": false
+		},
+		{
+			"type": "behavior",
+			"id": "DragnDrop",
+			"name": "Arrastrar y soltar",
+			"author": "Scirra",
+			"bundled": false
 		}
 	],
 	"uniqueId": "3dfw5d0npc0",
@@ -43,7 +57,8 @@
 			"Mouse",
 			"Empezar",
 			"istockphoto972476138612x",
-			"Menú"
+			"Menú",
+			"ControlTáctil"
 		],
 		"subfolders": []
 	},

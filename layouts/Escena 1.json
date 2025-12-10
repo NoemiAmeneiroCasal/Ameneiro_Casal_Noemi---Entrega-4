@@ -27,8 +27,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 766,
-						"y": 374,
+						"x": 650,
+						"y": 367,
 						"width": 1609,
 						"height": 760,
 						"originX": 0.5,
@@ -173,10 +173,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 395,
-						"y": 374,
-						"width": 213.25069033429804,
-						"height": 214.38099434667063,
+						"x": 656,
+						"y": 439,
+						"width": 310.9724436575205,
+						"height": 312.6207074931611,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -202,7 +202,14 @@
 					"sid": 249994186413941,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"ArrastrarYSoltar": {
+							"properties": {
+								"axes": "both",
+								"enabled": true
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 249994186413941,
 						"expanded": true
@@ -210,10 +217,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 648,
-						"y": 350,
-						"width": 136.48232061182608,
-						"height": 163.7787847341913,
+						"x": 451,
+						"y": 273,
+						"width": 59.07157278014587,
+						"height": 70.88588733617503,
 						"originX": 0.5,
 						"originY": 0.5,
 						"color": [
@@ -239,7 +246,14 @@
 					"sid": 823599058308579,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"ArrastrarYSoltar": {
+							"properties": {
+								"axes": "both",
+								"enabled": true
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 823599058308579,
 						"expanded": true
@@ -247,10 +261,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 207,
-						"y": 575,
-						"width": 149.22225300929549,
-						"height": 160.6546030382334,
+						"x": 232,
+						"y": 186,
+						"width": 68.36024180100492,
+						"height": 73.59751839059803,
 						"originX": 0.5060483870967742,
 						"originY": 0.5009363295880149,
 						"color": [
@@ -276,7 +290,14 @@
 					"sid": 142883438923851,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"ArrastrarYSoltar": {
+							"properties": {
+								"axes": "both",
+								"enabled": true
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 142883438923851,
 						"expanded": true
@@ -284,10 +305,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 575,
-						"y": 620,
-						"width": 249.74359698918292,
-						"height": 69.20999027674088,
+						"x": 408,
+						"y": 164,
+						"width": 179.0966335982623,
+						"height": 49.63200826513933,
 						"originX": 0.503921568627451,
 						"originY": 0.45047169811320753,
 						"color": [
@@ -313,7 +334,14 @@
 					"sid": 929407289722355,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"ArrastrarYSoltar": {
+							"properties": {
+								"axes": "both",
+								"enabled": true
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 929407289722355,
 						"expanded": true
@@ -321,10 +349,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 205,
-						"y": 347,
-						"width": 140.1387633417778,
-						"height": 176.28104007717806,
+						"x": 342,
+						"y": 303,
+						"width": 78.96216178083978,
+						"height": 99.32677921183839,
 						"originX": 0.5166389351081531,
 						"originY": 0.5013227513227513,
 						"color": [
@@ -350,7 +378,14 @@
 					"sid": 368332462882513,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"ArrastrarYSoltar": {
+							"properties": {
+								"axes": "both",
+								"enabled": true
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 368332462882513,
 						"expanded": true
@@ -358,10 +393,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 689,
-						"y": 113,
-						"width": 269.4123721366009,
-						"height": 144.4169832155532,
+						"x": 173,
+						"y": 332,
+						"width": 144.23600979895417,
+						"height": 77.31689989223054,
 						"originX": 0.4898336414048059,
 						"originY": 0.5948275862068966,
 						"color": [
@@ -387,7 +422,14 @@
 					"sid": 637218215218533,
 					"tags": "",
 					"instanceVariables": {},
-					"behaviors": {},
+					"behaviors": {
+						"ArrastrarYSoltar": {
+							"properties": {
+								"axes": "both",
+								"enabled": true
+							}
+						}
+					},
 					"instanceFolderItem": {
 						"sid": 637218215218533,
 						"expanded": true
@@ -395,10 +437,10 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 604.442148387416,
-						"y": 495.53259304584526,
-						"width": 288.65832816574283,
-						"height": 41.77191375651967,
+						"x": 226,
+						"y": 465,
+						"width": 205.72607417460972,
+						"height": 29.77073927676488,
 						"originX": 0.49600798403193613,
 						"originY": 0.44482758620689655,
 						"color": [

@@ -12,7 +12,7 @@
 			"conditions": [
 				{
 					"id": "on-clicked",
-					"objectClass": "Empezar",
+					"objectClass": "Menú",
 					"sid": 697919909687640
 				}
 			],
@@ -27,6 +27,12 @@
 				}
 			],
 			"sid": 471913079162819
+		},
+		{
+			"eventType": "block",
+			"conditions": [],
+			"actions": [],
+			"sid": 552579383013835
 		}
 	],
 	"sid": 929306679765430
