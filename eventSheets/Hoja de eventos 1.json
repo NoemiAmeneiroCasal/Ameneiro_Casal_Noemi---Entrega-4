@@ -6,6 +6,27 @@
 			"conditions": [],
 			"actions": [],
 			"sid": 841173393646264
+		},
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-clicked",
+					"objectClass": "Empezar",
+					"sid": 697919909687640
+				}
+			],
+			"actions": [
+				{
+					"id": "go-to-layout",
+					"objectClass": "System",
+					"sid": 214154587032318,
+					"parameters": {
+						"layout": "Inicio"
+					}
+				}
+			],
+			"sid": 471913079162819
 		}
 	],
 	"sid": 929306679765430

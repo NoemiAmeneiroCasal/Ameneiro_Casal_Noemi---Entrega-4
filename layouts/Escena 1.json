@@ -173,8 +173,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 373,
-						"y": 318,
+						"x": 395,
+						"y": 374,
 						"width": 213.25069033429804,
 						"height": 214.38099434667063,
 						"originX": 0.5,
@@ -321,8 +321,8 @@
 					"showing": true,
 					"locked": false,
 					"world": {
-						"x": 143,
-						"y": 142,
+						"x": 205,
+						"y": 347,
 						"width": 140.1387633417778,
 						"height": 176.28104007717806,
 						"originX": 0.5166389351081531,
@@ -409,6 +409,45 @@
 						],
 						"angle": 0,
 						"zElevation": 0
+					}
+				},
+				{
+					"type": "Menú",
+					"properties": {
+						"type": "button",
+						"text": "OK",
+						"tooltip": "",
+						"initially-visible": true,
+						"enabled": true,
+						"auto-font-size": true,
+						"checked": false,
+						"id": "",
+						"class": ""
+					},
+					"uid": 15,
+					"sid": 989846256576995,
+					"tags": "",
+					"instanceVariables": {},
+					"behaviors": {},
+					"instanceFolderItem": {
+						"sid": 989846256576995,
+						"expanded": true
+					},
+					"showing": true,
+					"locked": false,
+					"world": {
+						"x": 30,
+						"y": 29,
+						"width": 96,
+						"height": 39,
+						"originX": 0,
+						"originY": 0,
+						"color": [
+							1,
+							1,
+							1,
+							1
+						]
 					}
 				}
 			],
